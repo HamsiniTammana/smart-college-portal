@@ -1,0 +1,13 @@
+<h1>Admin Dashboard</h1>
+<a href="/logout">Logout</a>
+<h2>All Users</h2>
+<table border="1">
+<tr><th>ID</th><th>Username</th><th>Role</th></tr>
+{% for user in users %}
+<tr>
+<td>{{ user.id }}</td>
+<td>{{ user.username }}</td>
+<td>{{ user.role }}</td>
+</tr>
+{% endfor %}
+</table>
