@@ -1,0 +1,9 @@
+body { font-family: Arial; background-color: #f0f0f0; color: #333; }
+h1 { color: #1a73e8; }
+table { border-collapse: collapse; width: 80%; margin: 20px 0; }
+th, td { border: 1px solid #555; padding: 8px; text-align: left; }
+th { background-color: #4caf50; color: white; }
+tr:nth-child(even) { background-color: #f2f2f2; }
+a { color: #ff5722; text-decoration: none; }
+input, select { padding: 5px; margin: 5px 0; }
+button { background-color: #009688; color: white; padding: 5px 10px; border: none; }
